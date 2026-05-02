@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PILAH PILIH</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bebas+Neue&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Share+Tech&display=swap" rel="stylesheet">
+  <link href="Beranda.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand me-auto" href="Beranda.html">
+        <img src="pilah.png" alt="Logo Pilah Pilih" width="125" height="60">
+      </a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">pilah-pilih.</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li class="nav-item">
+              <a class="nav-link mx-lg-2 active" aria-current="page" href="Beranda.html">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-lg-2" href="Tentang.html">Tentang</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-lg-2" href="Mitra.html">Mitra</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-lg-2" href="Layanan.html">Layanan</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link mx-lg-2" href="#Kontak">Kontak Kami</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+<section  id="Beranda" class="hero-section">
+  <div class="container d-flex align-items-center justify-content-center fs-1 text-white flex-column">
+    <h1 class="muncul-atas">pilah-pilih.</h1>
+    <h2 class="muncul-bawah">Pilah Sampahnya, Pilih Solusinya, Pulih Nilainya</h2>
+    
+    <div class="btn-group-1 d-flex gap-3 mt-4 muncul-tombol">
+      <a href="Layanan.html" onclick="goToPage(0)" class="btn-utama">Layanan</a>
+      <a href="#Kontak" class="btn-sekunder">Kontak Kami</a>
+    </div>
+    
+  </div>
+</section>
+<div id="tentang" class="tentang">
+  <div class="tentang-inner">
+
+    <div class="tentang-text">
+      <h3>Siapa Kami</h3>
+      <p>
+        <strong>pilah-pilih.</strong> adalah perusahaan logistik sampah organik yang menyediakan 
+        solusi pengangkutan inovatif dan berkelanjutan. Dengan integrasi teknologi, kami 
+        mempermudah pengelolaan limbah organik agar dapat diolah kembali menjadi sumber daya 
+        bernilai secara efisien. Kami berkomitmen mempercepat transisi ekonomi sirkular demi 
+        menciptakan lingkungan yang lebih bersih bagi generasi mendatang.
+      </p>
+      
+      <div class="btn-group-1 d-flex gap-3">
+        <a href="Tentang.html" class="btn-utama">Tentang Kami</a>
+        <a href="#Kontak" class="btn-sekunder">Kontak Kami</a>
+      </div>
+    </div>
+
+    <div class="tentang-image">
+      <div class="image-wrapper">
+        <img src="us.png" alt="Fasilitas Logistik Pilah Pilih">
+      </div>
+    </div>
+
+  </div>
+</div>
+<div id="layanan" class="container text-center py-5">
+  <h4 class="mb-5">Layanan Kami</h4>
+  <div class="row align-items-center">
+    
+    <div class="col-lg-4 col-md-6 mb-4">
+      <a href="Layanan.html" onclick="goToPage(0)" class="card-link"> <div class="card-custom">
+          <img src="truck.png" alt="Logistik" class="img-fluid">
+          <div class="overlay-text">
+            <h3>On-Demand Industrial Pick-Up</h3>
+            <p>Layanan jemputan limbah berbasis permintaan. Penjadwalan instan berdasarkan jenis, lokasi, dan volume.</p>
+            <span class="learn-more">Pelajari lebih lanjut &rarr;</span>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <div class="col-lg-4 col-md-6 mb-4">
+      <a href="Layanan.html" onclick="goToPage(1)" class="card-link">
+        <div class="card-custom">
+          <img src="image-6-1024x683.jpeg" alt="Teknologi" class="img-fluid">
+          <div class="overlay-text">
+            <h3>Smart Sorting Bin & Packaging</h3>
+            <p>Penyediaan wadah standar industri. Menjamin sampah bebas kontaminasi selama perjalanan.</p>
+            <span class="learn-more">Pelajari lebih lanjut &rarr;</span>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <div class="col-lg-4 col-md-6 mb-4">
+      <a href="Layanan.html" onclick="goToPage(2)" class="card-link">
+        <div class="card-custom">
+          <img src="traceability.jpg" alt="Ekosistem" class="img-fluid">
+          <div class="overlay-text">
+            <h3>Traceability Report & Impact</h3>
+            <p>Akses Klien Portal untuk laporan transparansi dan sertifikat dampak untuk kebutuhan audit.</p>
+            <span class="learn-more">Pelajari lebih lanjut &rarr;</span>
+          </div>
+        </div>
+      </a>
+    </div>
+
+  </div>
+</div>
+  </div>
+</div>
+<div class="keunggulan py-5">
+  <div class="container text-center">
+    <h2 class="section-title mb-5">Kenapa Memilih Kami?</h2>
+    
+    <div class="row g-4">
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box">
+          <div class="icon-circle">
+            <i class="bi bi-truck"></i> </div>
+          <h5>Logistik Efisien</h5>
+          <p>Sistem pengangkutan terjadwal secara digital untuk efisiensi operasional maksimal.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box">
+          <div class="icon-circle">
+            <i class="bi bi-shield-check"></i>
+          </div>
+          <h5>Jaminan Audit</h5>
+          <p>Laporan transparan dan sertifikat dampak resmi untuk memenuhi standar audit lingkungan.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box">
+          <div class="icon-circle">
+            <i class="bi bi-box-seam"></i>
+          </div>
+          <h5>Zero Kontaminasi</h5>
+          <p>Wadah khusus standar industri memastikan sampah organik tidak tercemar material lain.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <div class="feature-box">
+          <div class="icon-circle">
+            <i class="bi bi-recycle"></i>
+          </div>
+          <h5>Dampak Sirkular</h5>
+          <p>Mengonversi limbah menjadi sumber daya bernilai tinggi bagi ekosistem pertanian.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+<section class="testimoni py-5">
+  <div class="container text-center">
+    <h2 class="section-title mb-5">Apa Kata Klien Kami?</h2>
+    
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <div class="testi-card">
+          <div class="testi-header d-flex align-items-center mb-3">
+            <img src="budi.jpg" alt="Foto Klien" class="testi-img">
+            <div class="testi-info ms-3 text-start">
+              <h6 class="testi-name">Budi Santoso</h6>
+              <span class="testi-job">Manajer Operasional PT Maju Jaya</span>
+            </div>
+          </div>
+          <div class="testi-rating text-start mb-2">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testi-text">"Sistem jemputan pilah-pilih sangat membantu pabrik kami dalam mengelola limbah organik secara rapi. Laporan auditnya pun sangat detail!"</p>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="testi-card">
+          <div class="testi-header d-flex align-items-center mb-3">
+            <img src="sari.jpg" alt="Foto Klien" class="testi-img">
+            <div class="testi-info ms-3 text-start">
+              <h6 class="testi-name">Sari Wijaya</h6>
+              <span class="testi-job">Pemilik Restoran Hijau</span>
+            </div>
+          </div>
+          <div class="testi-rating text-start mb-2">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testi-text">"Wadah kedap udara dari pilah-pilih benar-benar zero kontaminasi. Dapur kami tetap bersih dan tidak berbau meski mengelola banyak sampah sisa."</p>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="testi-card">
+          <div class="testi-header d-flex align-items-center mb-3">
+            <img src="andi.jpg" alt="Foto Klien" class="testi-img">
+            <div class="testi-info ms-3 text-start">
+              <h6 class="testi-name">Andi Pratama</h6>
+              <span class="testi-job">Fasilitas Manajemen Mall</span>
+            </div>
+          </div>
+          <div class="testi-rating text-start mb-2">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testi-text">"Laporan transparansi digital mereka sangat membantu tim kami saat proses sertifikasi ISO lingkungan. Sangat direkomendasikan!"</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <section class="mitra-kerjasama py-5">
+  <div class="container text-center">
+    <h2 class="section-title mb-5">Mitra Ekosistem Kami</h2>
+    
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-6 g-4 align-items-center">
+      <div class="col">
+        <div class="mitra-item">
+          <img src="Mitra Pengolah Biogas.png" alt="Mitra Pengolah Biogas" class="img-fluid gray-logo">
+        </div>
+      </div>
+      <div class="col">
+        <div class="mitra-item">
+          <img src="Mitra Kompos.png" alt="Mitra Kompos" class="img-fluid gray-logo">
+        </div>
+      </div>
+      <div class="col">
+        <div class="mitra-item">
+          <img src="Mitra Pakan Ternak.png" alt="Mitra Pakan Ternak" class="img-fluid gray-logo">
+        </div>
+      </div>
+      <div class="col">
+        <div class="mitra-item">
+          <img src="Mitra Industri Fertilizer.png" alt="Mitra Industri Fertilizer" class="img-fluid gray-logo">
+        </div>
+      </div>
+      <div class="col">
+        <div class="mitra-item">
+          <img src="Mitra Riset Lingkungan.png" alt="Mitra Riset Lingkungan" class="img-fluid gray-logo">
+        </div>
+      </div>
+      <div class="col">
+        <div class="mitra-item">
+          <img src="Mitra Pemerintah.png" alt="Mitra Pemerintah" class="img-fluid gray-logo">
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-5">
+      <p class="more-partners">...dan masih banyak lagi mitra strategis lainnya</p>
+    </div>
+  </div>
+</section>
+
+  <section class="cta-section py-5">
+  <div class="container">
+    <div class="cta-box text-center p-5">
+      <h2 class="cta-title">Tertarik dengan Layanan Kami?</h2>
+      <p class="cta-description mb-4">
+        Optimalkan pengelolaan limbah organik perusahaan Anda sekarang. Tim kami siap membantu Anda membangun sistem logistik yang efisien dan berkelanjutan.
+      </p>
+      
+      <a href="Formulir.html" target="_blank" class="btn-cta">
+        <i class="bi bi-pencil-square me-2"></i> Isi Formulir
+      </a>
+      
+      <div class="mt-4">
+        <small class="cta-note">*Konsultasi awal gratis untuk mitra industri baru</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer-section">
+  <div class="container">
+    <div class="row justify-content-between">
+      
+      <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+        <h5 class="footer-logo mb-4">Pilah-Pilih.</h5>
+        <div id="Kontak" class="contact-info">
+          <p><i class="bi bi-geo-alt-fill"></i> Surabaya, Jawa Timur (ITS Area)</p>
+          <p><i class="bi bi-whatsapp"></i> +62 812-3456-7890</p>
+          <p><i class="bi bi-envelope-fill"></i> info@pilahpilih.com</p>
+          <p><i class="bi bi-instagram"></i> @pilah-pilih.</p>
+          <p><i class="bi bi-twitter-x"></i> @pilah-pilih.</p> 
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+        <h5 class="footer-heading">Layanan</h5>
+        <ul class="footer-links">
+          <li><a href="Layanan.html" onclick="goToPage(0)">On-Demand Pick-Up</a></li>
+          <li><a href="Layanan.html" onclick="goToPage(1)">Smart Sorting Bin</a></li>
+          <li><a href="Layanan.html" onclick="goToPage(2)">Traceability Report</a></li>
+          <li><a href="Formulir.html">Circular Consultation</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-4 col-md-12">
+        <h5 class="footer-heading">Navigasi</h5>
+        <ul class="footer-links">
+          <li><a href="Tentang.html">Tentang Kami</a></li>
+          <li><a href="Formulir.html">Klien Portal</a></li>
+          <li><a href="Mitra.html">Mitra Kami</a></li>
+          <li><a href="#Kontak">Kontak Kami</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom mt-5 pt-4">
+      <p>&copy; 2026 pilah-pilih. Logistik Sampah Organik. Semua Hak Dilindungi.</p>
+    </div>
+  </div>
+</footer>
+</section>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

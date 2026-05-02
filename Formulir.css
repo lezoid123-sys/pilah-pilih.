@@ -1,0 +1,221 @@
+
+    /* Custom Palet Warna Pilah Pilih */
+    :root {
+      --bone: #e5d7c4;
+      --kombu-green: #354024;
+      --moss-green: #889063;
+      --tan: #cfbb88;
+      --cafe-noir: #4c3d19;
+      --primary-color: #354024;
+      --white: #ffffff;
+      --transition-smooth: all 0.3s ease-in-out;
+    }
+
+    body {
+      background-color: var(--bone);
+      color: var(--cafe-noir);
+      padding-top: 100px;
+    }
+.navbar {
+    background-color: var(--white);
+    height: 80px;
+    margin: 20px;
+    border-radius: 16px;
+    padding: 0.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+.navbar-brand {
+    font-weight: 500;
+    color: #889063;
+    font-size: 24px;
+    transition: var(--transition-smooth);
+}
+.navbar-toggler {
+    border: none;
+    font-size: 1.25rem;
+}
+.navbar-toggler:focus, 
+.btn-close:focus {
+    box-shadow: none;
+    outline: none;
+}
+.nav-link {
+    color: #889063;
+    font-weight: 500;
+    position: relative;
+    transition: var(--transition-smooth);
+}
+.nav-link:hover, 
+.nav-link.active {
+    color: var(--primary-color) !important;
+}
+@media (min-width: 991px) {
+    .nav-link::before {
+        content: "";
+        position: absolute;
+        bottom: -5px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 0;
+        height: 2px;
+        background-color: var(--primary-color);
+        visibility: hidden;
+        transition: var(--transition-smooth);
+    }
+    .nav-link:hover::before, 
+    .nav-link.active::before {
+        width: 100%;
+        visibility: visible;
+    }
+}
+
+    /* --- CUSTOM HERO SECTION --- */
+
+    .hero-pilah {
+      background-color: var(--kombu-green); /* Pakai hijau gelap sesuai palet kita */
+      color: var(--bone); /* Warna teks krem lembut */
+      padding: 100px 20px;
+      text-align: center;
+      position: relative; /* Supaya hiasan lingkaran bisa diatur posisinya */
+      overflow: hidden; /* Agar hiasan lingkaran tidak keluar dari layar */
+    }
+
+    /* Hiasan Lingkaran (Elemen Grafis di pojok) */
+    .hero-pilah::before, .hero-pilah::after {
+      content: "";
+      position: absolute;
+      border: 1px solid rgba(229, 215, 196, 0.2); /* Garis lingkaran tipis transparan */
+      border-radius: 50%;
+    }
+
+    .hero-pilah::before {
+      width: 300px; height: 300px;
+      top: -100px; left: -100px; /* Lingkaran di pojok kiri atas */
+    }
+
+    .hero-pilah::after {
+      width: 400px; height: 400px;
+      bottom: -150px; right: -150px; /* Lingkaran di pojok kanan bawah */
+    }
+
+    /* Tulisan kecil di paling atas */
+    .hero-subtitle {
+      font-family: 'Share Tech', sans-serif; /* Font request ketua */
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      font-size: 0.9rem;
+      color: var(--tan); /* Pakai warna aksen Tan */
+      margin-bottom: 20px;
+    }
+
+    /* Judul Utama */
+    .hero-title {
+      font-family: 'Bricolage Grotesque', sans-serif; /* Font request ketua */
+      font-weight: 400;
+      font-size: 3.5rem;
+      max-width: 800px;
+      margin: 0 auto 20px;
+      line-height: 1.1;
+    }
+
+    /* Teks yang miring (italic) di judul */
+    .hero-title em {
+      font-style: italic;
+      color: var(--tan); /* Memberi highlight pada kata penting */
+    }
+
+    /* Deskripsi di bawah judul */
+    .hero-desc {
+      font-family: 'Bricolage Grotesque', sans-serif;
+      font-weight: 300;
+      max-width: 600px;
+      margin: 0 auto;
+      opacity: 0.8;
+      line-height: 1.6;
+    }
+
+    /* Garis pembatas kecil di bawah deskripsi */
+    .hero-divider {
+      width: 50px;
+      height: 1px;
+      background-color: var(--tan);
+      margin: 30px auto 0;
+    }
+    /* --- FORM STYLE --- */
+    .brand-title { color: var(--kombu-green); font-weight: 800; }
+    .tagline { color: var(--moss-green); font-style: italic; margin-bottom: 30px; }
+    
+    .form-card {
+      background: #ffffff;
+      border: none;
+      border-top: 6px solid var(--tan);
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+    .btn-submit {
+      background-color: var(--tan);
+      color: var(--kombu-green);
+      font-weight: bold;
+      border: none;
+      padding: 12px;
+    }
+    .btn-submit:hover { background-color: var(--moss-green); color: white; }
+
+    /* --- FOOTER STYLE (NEW) --- */
+    .footer-section {
+      background-color: var(--cafe-noir);
+      color: var(--bone);
+      padding: 60px 0 20px;
+      margin-top: 80px;
+    }
+    .footer-logo {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    color: #cfbb88;
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-bottom: 25px;
+    text-transform: lowercase;
+    letter-spacing: 1px;
+    }
+
+    .footer-heading {
+      color: var(--tan);
+      font-weight: 700;
+      margin-bottom: 25px;
+      text-transform: uppercase;
+      font-size: 1.1rem;
+    }
+    .footer-links { list-style: none; padding: 0; }
+    .footer-links li { margin-bottom: 12px; }
+    .footer-links a {
+      color: var(--bone);
+      text-decoration: none;
+      transition: 0.3s;
+      opacity: 0.8;
+    }
+    .footer-links a:hover {
+      color: var(--tan);
+      opacity: 1;
+      padding-left: 5px;
+    }
+    .footer-bottom {
+      border-top: 1px solid rgba(229, 215, 196, 0.1);
+      text-align: center;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+    .contact-info p {
+    display: flex;
+    align-items: flex-start; 
+    margin-bottom: 12px;
+    font-family: 'Share Tech', sans-serif;
+    color: #e5d7c4;
+    }
+
+    .contact-info i {
+        color: #cfbb88;  
+        font-size: 1rem;  
+        min-width: 28px; 
+        margin-top: 2px; 
+
+    }

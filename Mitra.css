@@ -1,0 +1,397 @@
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    /* Color Palette */
+    --primary-color: #354024;
+    --secondary-color: #889063;
+    --bone: #e5d7c4;
+    --kombu-green: #354024;
+    --moss-green: #889063;
+    --tan: #cfbb88;
+    --cafe-noir: #4c3d19;
+    --white: #ffffff;
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s ease-in-out;
+    
+    /* Spacing */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2rem;
+    --spacing-xl: 3rem;
+    --spacing-2xl: 4rem;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Padding-top dihilangkan agar Hero Section menyentuh batas atas browser */
+body {
+    overflow-x: hidden;
+    background-color: var(--bone);
+    color: var(--cafe-noir);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+/* ===================================
+   NAVBAR SECTION (TIDAK DIUBAH)
+   =================================== */
+.navbar {
+    background-color: var(--white);
+    height: 80px;
+    margin: 20px;
+    border-radius: 16px;
+    padding: 0.5rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+.navbar-brand {
+    font-weight: 500;
+    color: var(--secondary-color);
+    font-size: 24px;
+    transition: var(--transition-smooth);
+}
+.navbar-toggler {
+    border: none;
+    font-size: 1.25rem;
+}
+.navbar-toggler:focus, 
+.btn-close:focus {
+    box-shadow: none;
+    outline: none;
+}
+.nav-link {
+    color: var(--secondary-color);
+    font-weight: 500;
+    position: relative;
+    transition: var(--transition-smooth);
+}
+.nav-link:hover, 
+.nav-link.active {
+    color: var(--primary-color) !important;
+}
+@media (min-width: 991px) {
+    .nav-link::before {
+        content: "";
+        position: absolute;
+        bottom: -5px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 0;
+        height: 2px;
+        background-color: var(--primary-color);
+        visibility: hidden;
+        transition: var(--transition-smooth);
+    }
+    .nav-link:hover::before, 
+    .nav-link.active::before {
+        width: 100%;
+        visibility: visible;
+    }
+}
+
+/* ===================================
+   HERO SECTION
+   =================================== */
+.hero-section {
+    position: relative;
+    background: url('partnership.jpg') no-repeat center;
+    background-size: cover;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 0;
+}
+.hero-section .container {
+    z-index: 1; 
+    text-align: center;
+}
+.hero-section h1 {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    color: var(--white);
+    font-size: 4rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+.hero-section h2 {
+    font-family: 'Share Tech', sans-serif;
+    color: var(--white);
+    font-size: 2.5rem;
+    font-weight: 400;
+}
+
+@keyframes Atas {
+    from { opacity: 0; transform: translateY(-50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes Bawah {
+    from { opacity: 0; transform: translateY(50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.muncul-atas {
+    animation: Atas 1.2s ease-out forwards;
+}
+.muncul-bawah {
+    animation: Bawah 1.2s ease-out forwards;
+}
+
+/* ===================================
+   SECTION TITLES & SUBTITLES
+   =================================== */
+.section-title {
+    font-size: 2rem;
+    color: var(--kombu-green);
+    margin-bottom: var(--spacing-md);
+    font-weight: 700;
+    text-align: center;
+    position: relative;
+    padding-bottom: var(--spacing-md);
+}
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: var(--tan);
+    border-radius: 2px;
+}
+.section-subtitle {
+    text-align: center;
+    color: var(--moss-green);
+    font-size: 1.125rem;
+    margin-bottom: var(--spacing-xl);
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ===================================
+   PARTNERS SECTION
+   =================================== */
+.partners-section {
+    padding: var(--spacing-2xl) 0;
+    background-color: var(--bone);
+}
+
+.partners-section .container h3{
+    font-family: 'Bricolage Grotesque', sans-serif;
+    color: var(--primary-color);
+    font-size: 4rem;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+.partners-section .container h4{
+    font-family: 'Share Tech', sans-serif;
+    color: var(--secondary-color);
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: var(--spacing-xl);
+}
+.partners-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-xl);
+    margin-top: var(--spacing-2xl);
+    align-items: stretch;
+}
+
+/* Partner Cards */
+.partner-card {
+    background-color: var(--white);
+    border: 2px solid var(--tan);
+    border-radius: 12px;
+    padding: var(--spacing-xl);
+    transition: var(--transition-smooth);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    flex-grow: 1;
+}
+.partner-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(53, 64, 36, 0.15);
+    border-color: var(--moss-green);
+}
+
+/* Partner Icon dibuat Fix 1x1 */
+.partner-icon {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto var(--spacing-md) auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(207, 187, 136, 0.15); /* Aksen background opsional untuk highlight rasio 1:1 */
+    border-radius: 12px;
+}
+.partner-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Agar logo presisi dan tidak terpotong */
+    padding: 10px;
+}
+.partner-icon i {
+    font-size: 60px; /* Ukuran icon diperbesar agar sesuai dengan kotak 120px */
+    color: var(--kombu-green);
+}
+
+.partner-card h4 {
+    font-size: 1.5rem;
+    color: var(--kombu-green);
+    margin-bottom: var(--spacing-md);
+    font-weight: 600;
+}
+
+/* Teks dibuat Justify */
+.partner-card p {
+    font-size: 1rem;
+    color: var(--cafe-noir);
+    margin-bottom: var(--spacing-lg);
+    flex-grow: 1;
+    line-height: 1.6;
+    text-align: justify; 
+}
+
+/* ===================================
+   FOOTER SECTION (TIDAK DIUBAH)
+   =================================== */
+.footer-section {
+    background-color: #354024; 
+    padding: 80px 0 30px;
+    color: #e5d7c4; 
+}
+.footer-logo {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    color: #cfbb88;
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-bottom: 25px;
+    text-transform: lowercase;
+    letter-spacing: 1px;
+}
+.footer-heading {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    color: #cfbb88;
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.contact-info p {
+    display: flex;
+    align-items: flex-start; 
+    margin-bottom: 12px;
+    font-family: 'Share Tech', sans-serif;
+    font-size: 1rem;
+    color: #e5d7c4;
+    opacity: 0.9;
+    transition: 0.3s;
+}
+.contact-info p:hover {
+    opacity: 1;
+    color: #cfbb88; 
+}
+.contact-info i {
+    color: #cfbb88;  
+    font-size: 1.25rem;  
+    min-width: 28px; 
+    margin-top: 2px; 
+    transition: 0.3s;
+}
+.contact-info p:hover i {
+    transform: translateX(3px);
+}
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.footer-links li {
+    margin-bottom: 12px;
+}
+.footer-links li a {
+    font-family: 'Share Tech', sans-serif;
+    color: #e5d7c4;
+    text-decoration: none;
+    font-size: 1.25rem;
+    opacity: 0.8;
+    transition: 0.3s;
+    display: inline-block;
+}
+.footer-links li a:hover {
+    opacity: 1;
+    color: #cfbb88;
+    padding-left: 5px;
+}
+.footer-bottom {
+    border-top: 1px solid rgba(229, 215, 196, 0.1);
+    text-align: center;
+}
+.footer-bottom p {
+    font-family: 'Share Tech', sans-serif;
+    font-size: 0.85rem;
+    opacity: 0.6;
+    margin-bottom: 0; 
+}
+
+/* ===================================
+   RESPONSIVE DESIGN
+   =================================== */
+@media (max-width: 768px) {
+    /* Hero */
+    .hero-section {
+        padding: var(--spacing-xl) 0;
+    }
+    .hero-content h2 {
+        font-size: 1.75rem;
+    }
+    .hero-content p {
+        font-size: 1rem;
+    }
+    /* Partners Grid */
+    .partners-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Hero */
+    .hero-section {
+        padding: var(--spacing-lg) 0;
+    }
+    .hero-content h2 {
+        font-size: 1.5rem;
+    }
+    .section-title {
+        font-size: 1.5rem;
+    }
+    /* Sections */
+    .partners-section {
+        padding: var(--spacing-lg) 0;
+    }
+}
